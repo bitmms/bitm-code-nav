@@ -65,6 +65,12 @@ const _websiteConfigData = [
                 "logo": "svg/website/wx-filehelper.svg"
             },
             {
+                "name": "墨墨记忆卡",
+                "href": "https://www.markji.com",
+                "desc": "墨墨记忆卡",
+                "logo": "svg/website/markji.png"
+            },
+            {
                 "name": "文件转化器",
                 "href": "https://www.freeconvert.com/zh",
                 "desc": "在线格式转换工具",
