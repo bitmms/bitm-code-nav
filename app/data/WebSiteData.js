@@ -687,6 +687,18 @@ const _websiteConfigData = [
                 "href": "https://rts.cn/freeswitch",
                 "desc": "FreeSWITCH 相关资源",
                 "logo": "svg/website/doc-freeswitch.svg"
+            },
+            {
+                "name": "SqlSugar",
+                "href": "https://www.donet5.com/Home/Doc",
+                "desc": "一款老牌 .NET 开源 ORM 框架",
+                "logo": "svg/website/doc-sqlsugar.svg"
+            },
+            {
+                "name": "FreeSql",
+                "href": "https://freesql.net/",
+                "desc": "功能简单且强大的对象关系映射 ORM 组件",
+                "logo": "svg/website/doc-freesql.png"
             }
         ]
     }
