@@ -467,12 +467,6 @@ const _websiteConfigData = [
                 "logo": "svg/website/cloud-service-of-sqlpub.svg"
             },
             {
-                "name": "db4free",
-                "href": "https://www.db4free.net/",
-                "desc": "免费的 MySQL 数据库",
-                "logo": "svg/website/cloud-service-of-db4free.svg"
-            },
-            {
                 "name": "Cloud-Redis",
                 "href": "https://cloud.redis.io/",
                 "desc": "免费的 Redis 数据库",
@@ -541,39 +535,9 @@ const _websiteConfigData = [
         ]
     },
     {
-        "category": "各种云盘",
-        "iconSvg": "svg/nav/cloudDrive.svg",
-        "children": [
-            {
-                "name": "阿里云盘",
-                "href": "https://www.alipan.com",
-                "desc": "不限速，界面简洁易用",
-                "logo": "svg/website/cloud-drive-of-alibaba.svg"
-            },
-            {
-                "name": "百度网盘",
-                "href": "https://pan.baidu.com",
-                "desc": "功能强大，资源分享广泛",
-                "logo": "svg/website/cloud-drive-of-baidu.svg"
-            },
-            {
-                "name": "迅雷云盘",
-                "href": "https://pan.xunlei.com/login",
-                "desc": "支持边下边播，资源丰富",
-                "logo": "svg/website/cloud-drive-of-xunlei.svg"
-            }
-        ]
-    },
-    {
         "category": "技术文档",
         "iconSvg": "svg/nav/document.svg",
         "children": [
-            {
-                "name": "微软技术文档",
-                "href": "https://learn.microsoft.com/zh-cn/docs/",
-                "desc": "微软全系产品技术文档中心",
-                "logo": "svg/website/doc-mc.svg"
-            },
             {
                 "name": "数据库内核月报",
                 "href": "http://mysql.taobao.org/monthly/",
@@ -623,34 +587,10 @@ const _websiteConfigData = [
                 "logo": "svg/website/doc-axios.svg"
             },
             {
-                "name": "AJAX 教程",
-                "href": "https://www.runoob.com/ajax/ajax-tutorial.html",
-                "desc": "AJAX 菜鸟教程",
-                "logo": "svg/website/doc-ajax.svg"
-            },
-            {
-                "name": "VueUse",
-                "href": "https://vueuse.org/",
-                "desc": "基础 Vue 组合式工具的集合",
-                "logo": "svg/website/doc-vueuse.svg"
-            },
-            {
-                "name": "MDN Web Docs",
-                "href": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
-                "desc": "MDN Web 开发学习文档",
-                "logo": "svg/website/doc-mdn.svg"
-            },
-            {
                 "name": "Nuxt.js",
                 "href": "https://nuxt.com",
                 "desc": "Nuxt.js 官方文档",
                 "logo": "svg/website/doc-nuxt.svg"
-            },
-            {
-                "name": "Next.js",
-                "href": "https://www.nextjs.cn",
-                "desc": "Next.js 官方文档",
-                "logo": "svg/website/doc-next.svg"
             },
             {
                 "name": "Chart.js",
@@ -671,12 +611,6 @@ const _websiteConfigData = [
                 "logo": "svg/website/doc-electron.svg"
             },
             {
-                "name": "Cocos Creator",
-                "href": "https://www.cocos.com/creator",
-                "desc": "Cocos Creator 官方文档",
-                "logo": "svg/website/doc-cocos.svg"
-            },
-            {
                 "name": "PostgreSQL",
                 "href": "https://www.postgresql.org",
                 "desc": "PostgreSQL 官方网站",
@@ -687,6 +621,12 @@ const _websiteConfigData = [
                 "href": "https://rts.cn/freeswitch",
                 "desc": "FreeSWITCH 相关资源",
                 "logo": "svg/website/doc-freeswitch.svg"
+            },
+            {
+                "name": "微软技术文档",
+                "href": "https://learn.microsoft.com/zh-cn/docs/",
+                "desc": "微软全系产品技术文档中心",
+                "logo": "svg/website/doc-mc.svg"
             },
             {
                 "name": "SqlSugar",
