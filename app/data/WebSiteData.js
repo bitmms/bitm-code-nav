@@ -101,12 +101,6 @@ const _websiteConfigData = [
                 "logo": "svg/website/555-movie.svg"
             },
             {
-                "name": "NineData",
-                "href": "https://ninedata.cloud/",
-                "desc": "多云数据管理云服务",
-                "logo": "svg/website/ninedata.svg"
-            },
-            {
                 "name": "热铁盒网页托管",
                 "href": "https://host-intro.retiehe.com",
                 "desc": "发布网站就像发朋友圈一样简单",
@@ -183,12 +177,6 @@ const _websiteConfigData = [
                 "href": "https://arena.ai",
                 "desc": "大模型 AI 竞技场",
                 "logo": "svg/website/ai-llm-arena.svg"
-            },
-            {
-                "name": "灵芽API",
-                "href": "https://api.lingyaai.cn/",
-                "desc": "一站式对接各种大模型",
-                "logo": "svg/website/ai-llm-lingyaai.png"
             }
         ]
     },
