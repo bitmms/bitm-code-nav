@@ -111,6 +111,12 @@ const _websiteConfigData = [
                 "href": "https://host-intro.retiehe.com",
                 "desc": "发布网站就像发朋友圈一样简单",
                 "logo": "svg/website/retiehe.png"
+            },
+            {
+                "name": "德泰克公共网盘",
+                "href": "https://dtkpmoffice.cn5.quickconnect.cn/",
+                "desc": "德泰克公共网盘",
+                "logo": "svg/website/dtk.png"
             }
         ]
     },
